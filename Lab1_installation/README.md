@@ -20,7 +20,7 @@ As of January 2026, the ROS ecosystem has fully transitioned from ROS 1 to ROS 2
 | Distribution | Release Date | EOL Date | Target Ubuntu Version |
 |---|---|---|---|
 | Lyrical Luth | May 2026 | May 2031 | Ubuntu 26.04 |
-| Kilted Kaiju | May 2025 | Dec 2026 | Ubuntu 24.04 / 25.04 |
+| Kilted Kaiju | May 2025 | Dec 2026 (EOL) | Ubuntu 24.04 / 25.04 |
 | Jazzy Jalisco | May 2024 | May 2029 (LTS) | Ubuntu 24.04 |
 | Humble Hawksbill | May 2022 | May 2027 (LTS) | Ubuntu 22.04 |
 | Iron Irwini | May 2023 | Dec 2024 (EOL) | Ubuntu 22.04 |
